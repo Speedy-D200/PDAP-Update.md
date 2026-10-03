@@ -1,3 +1,4 @@
+Week 3 Notes:
 Okay so i was inspired by the trip to billings bridge estate, and some of the tools we used during the trip, and i have an idea of what i might want to do
 
 I want to record the use of ruins within a set area of the European Dead Zone from the Video Game Destiny 2
