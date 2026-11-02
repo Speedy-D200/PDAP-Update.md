@@ -27,6 +27,19 @@ Archaeogaming tools and methods
 -Landscape Archeology/Survey => Site Survey
 -"Site Survey is simply a landscape survey on a smaller scale: area is smaller, but the focus is finer" pg 115
 -Consider how to perform sample excavation in a synthetic environment 
--
+-Documentation
+-"if one is performing a reconnaissance of apossible site, the archaeologist will keep a notebook of observations,
+draw a map, create digital maps from GIS points, photograph the area generally, and note surface finds." Pg 118
+-"The purposes of documentation fall into two categories: (1) preservation of the archaeological record, and (2) analyses of recovered data.
+Documentation can help establish a site’s chronology" Pg 119
+-"Identifying in-world artifacts through context and then through type/style can assist in dating
+them or creating a biography for a particular digital artifact. It is likely,
+with examples of machine-created culture, that new materials, fabrics,
+forms, styles, and history will manifest, alien to the human experience." Pg 120.
+-"Artifacts typically comprise assemblages, a collection of objects—
+either objects of the same kind spread across the site or, more typically, 
+objects of different kinds of materials found in the same place. " Pg 120
+-"
+
 
 additional sources https://carleton.scholaris.ca/server/api/core/bitstreams/ff1d09d4-82f9-4c9f-806c-0c3c95d675cc/content
