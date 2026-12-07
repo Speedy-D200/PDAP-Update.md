@@ -1,6 +1,6 @@
 # How to Map in Destiny 2
 
-First and foremost, how to do traditional mapping? 
+## First and foremost, how to do traditional mapping? 
 
 Although there are many ways to record maps, and with modern tools it can be easy to record new maps using satellite data, our question in mind is to show the use classic methods of 
 archaeological data recording in digital landscapes. In addition, I am personally not good with alot of the digital tools that are required to perform some these more complex
