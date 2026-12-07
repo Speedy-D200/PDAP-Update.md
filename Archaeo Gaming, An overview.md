@@ -71,23 +71,35 @@ ___
 
 ## Archaeogaming Documentation:
 
-So a key to this will be making sure we have 
+So a key to this will be making sure we have proper documentation, which we have discussed in length in class. I will go more into the documentaion in the collection
+and recording section of this repository. 
 
 -"if one is performing a reconnaissance of apossible site, the archaeologist will keep a notebook of observations,
 draw a map, create digital maps from GIS points, photograph the area generally, and note surface finds." Pg 118
 
+*note: we will be using mainly photographs and drawn maps during our site survey*
+
 -"The purposes of documentation fall into two categories: (1) preservation of the archaeological record, and (2) analyses of recovered data.
 Documentation can help establish a site’s chronology" Pg 119
+
+*note: this is where the real archeology part of archeogaming comes into play. Once we've collected the data, we see here the preservation and analysis part of archeology, 
+and where a lot of important archeological information and insights come into play.
 
 -"Identifying in-world artifacts through context and then through type/style can assist in dating
 them or creating a biography for a particular digital artifact. It is likely,
 with examples of machine-created culture, that new materials, fabrics,
 forms, styles, and history will manifest, alien to the human experience." Pg 120.
 
+*note: there a couple of key forces at play when taking a look at the history of the EDZ site we are going to be exploring and doing our site survey in, 
+but the cool part is going to be making the connections to the history and impact that each group had on the area*
+
 -"Artifacts typically comprise assemblages, a collection of objects—
 either objects of the same kind spread across the site or, more typically, 
 objects of different kinds of materials found in the same place. " Pg 120
 
+*note: this may be hard to do, but there are many artifacts from each race and group that has impacted the area that we can use to get some more context clues about the area itself*
+
+___
 
 
 additional sources https://carleton.scholaris.ca/server/api/core/bitstreams/ff1d09d4-82f9-4c9f-806c-0c3c95d675cc/content
