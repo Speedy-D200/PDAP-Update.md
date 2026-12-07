@@ -35,7 +35,8 @@ ___
 
 ## Archaeogaming Tools:
 
-In our tools sections we go more into depth on what the tools are and how we will be using them, but here are the research points from the book:
+In our tools sections we go more into depth on what the tools are and how we will be using them, but here are the research points from the book that helped guide the decision 
+on what to include and what to synthesis within the game so we can use similar tools in the virtual space.
 
 -Computer/console, a pointing device, capturing software Pg 108
 
